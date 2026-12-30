@@ -9,3 +9,5 @@ Open `turn.html` in a browser. To rebuild it after changing `turn.js` or `turn.c
 - **C, Move bar**: the site's own Move bar, a button for each kind of Move and a list to choose from.
 
 `#a-full-phone` in the address opens way a, situation full (all, up, two, full), phone size.
+
+**Chosen by the owner: B, Tap does it.** The reasons and known limits are on the ticket.

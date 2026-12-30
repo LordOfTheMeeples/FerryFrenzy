@@ -1,0 +1,2 @@
+{ "name": "ferry-frenzy-computer-opponent-prototype", "private": true, "type": "module",
+  "devDependencies": { "@lordofthemeeples/sdk": "^0.6.0" } }

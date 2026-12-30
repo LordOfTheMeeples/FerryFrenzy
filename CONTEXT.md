@@ -72,6 +72,10 @@ _Avoid_: Outbound
 A Passenger on its way back to the Mainland, to the country on its back. Nobody may look at its front.
 _Avoid_: Homebound, returning
 
+**Flag**:
+The country a Passenger is from, Canada or the USA, shown on its back. It is all anyone knows of a face-down Passenger.
+_Avoid_: Origin, nationality
+
 **Load**:
 To take a Passenger aboard from the terminal at the ferry's space.
 _Avoid_: Pick up, board

@@ -1,0 +1,155 @@
+{
+  "source": "docs/source/Game Components.pdf, read card by card from the page images and checked against a second, independent reading, 2026-12-30. Pages are PDF pages; positions run left to right, top row first. Icons in printed text are written {vp}, {token}, {orders} and {upgrade}; a / marks a dividing line. Names and text are as printed, misprints included.",
+  "manifest": [
+    {"id": "manifest-01", "value": 1, "orders": 2, "upgrades": 3, "tokens": 0, "tokenCost": 0, "refreshUpTo": 0, "movesOrca": false, "page": 4},
+    {"id": "manifest-02", "value": 2, "orders": 3, "upgrades": 2, "tokens": 0, "tokenCost": 0, "refreshUpTo": 0, "movesOrca": false, "page": 4},
+    {"id": "manifest-03", "value": 3, "orders": 3, "upgrades": 1, "tokens": 1, "tokenCost": 0, "refreshUpTo": 0, "movesOrca": false, "page": 4},
+    {"id": "manifest-04", "value": 4, "orders": 4, "upgrades": 1, "tokens": 0, "tokenCost": 0, "refreshUpTo": 0, "movesOrca": false, "page": 4},
+    {"id": "manifest-05", "value": 5, "orders": 3, "upgrades": 1, "tokens": 2, "tokenCost": 0, "refreshUpTo": 0, "movesOrca": false, "page": 4},
+    {"id": "manifest-06", "value": 6, "orders": 4, "upgrades": 0, "tokens": 4, "tokenCost": 0, "refreshUpTo": 0, "movesOrca": false, "page": 4},
+    {"id": "manifest-07", "value": 7, "orders": 5, "upgrades": 0, "tokens": 3, "tokenCost": 0, "refreshUpTo": 0, "movesOrca": false, "page": 4},
+    {"id": "manifest-08", "value": 8, "orders": 6, "upgrades": 0, "tokens": 2, "tokenCost": 0, "refreshUpTo": 0, "movesOrca": false, "page": 4},
+    {"id": "manifest-09", "value": 9, "orders": 6, "upgrades": 0, "tokens": 1, "tokenCost": 0, "refreshUpTo": 0, "movesOrca": true, "page": 5},
+    {"id": "manifest-10", "value": 10, "orders": 5, "upgrades": 0, "tokens": 0, "tokenCost": 0, "refreshUpTo": 3, "movesOrca": true, "page": 5},
+    {"id": "manifest-11", "value": 11, "orders": 5, "upgrades": 0, "tokens": 0, "tokenCost": 1, "refreshUpTo": 5, "movesOrca": true, "page": 5},
+    {"id": "manifest-12", "value": 12, "orders": 6, "upgrades": 0, "tokens": 0, "tokenCost": 1, "refreshUpTo": 7, "movesOrca": true, "page": 5}
+  ],
+  "events": [
+    {
+      "id": "legendary-lopez",
+      "name": "Legendary Lopez",
+      "copies": 1,
+      "text": "+1 {vp} per passenger when Loading OR Unloading at LOPEZ this round",
+      "effects": [{"type": "island-bonus", "island": "lopez", "vp": 1, "on": ["load", "unload"]}],
+      "printed": [{"page": 5, "position": 5}]
+    },
+    {
+      "id": "san-juan-supremacy",
+      "name": "San Juan Supremacy",
+      "copies": 1,
+      "text": "+1 {vp} per passenger when Loading OR Unloading at SAN JUAN this round",
+      "effects": [{"type": "island-bonus", "island": "san-juan", "vp": 1, "on": ["load", "unload"]}],
+      "printed": [{"page": 5, "position": 6}]
+    },
+    {
+      "id": "saintly-shaw",
+      "name": "Saintly Shaw",
+      "copies": 1,
+      "text": "+1 {vp} per passenger when Loading OR Unloading at SHAW this round",
+      "effects": [{"type": "island-bonus", "island": "shaw", "vp": 1, "on": ["load", "unload"]}],
+      "printed": [{"page": 5, "position": 7}]
+    },
+    {
+      "id": "orcas-oasis",
+      "name": "Orcas Oasis",
+      "copies": 1,
+      "text": "+1 {vp} per passenger when Loading OR Unloading at ORCAS this round",
+      "effects": [{"type": "island-bonus", "island": "orcas", "vp": 1, "on": ["load", "unload"]}],
+      "printed": [{"page": 5, "position": 8}]
+    },
+    {
+      "id": "pod-sighting",
+      "name": "Pod Sighting",
+      "copies": 1,
+      "text": "+ 2 {vp} when entering a space with the Orca this round (max once per round limit still applies) / Add 3 Passengers face-up to the Mainland Terminal from the top of the passenger deck",
+      "effects": [{"type": "orca-bonus", "vp": 2}, {"type": "add-mainland-passengers", "count": 3}],
+      "printed": [{"page": 6, "position": 1}]
+    },
+    {
+      "id": "ahead-of-schedule",
+      "name": "Ahead of Schedule",
+      "copies": 1,
+      "text": "All players gets +2 {orders} this round / All Players gain 2 {token} right now",
+      "effects": [{"type": "extra-orders", "orders": 2}, {"type": "gain-tokens", "tokens": 2}],
+      "printed": [{"page": 6, "position": 2}]
+    },
+    {
+      "id": "repairs",
+      "name": "Repairs",
+      "copies": 2,
+      "text": "All players may {upgrade} right now for free",
+      "effects": [{"type": "free-upgrade", "upgrades": 1}],
+      "printed": [{"page": 6, "position": 3}, {"page": 6, "position": 8}]
+    },
+    {
+      "id": "heading-home",
+      "name": "Heading Home",
+      "copies": 2,
+      "text": "+2 {vp} per passenger when Loading FACE-DOWN passengers this round",
+      "effects": [{"type": "load-face-down-bonus", "vp": 2}],
+      "printed": [{"page": 6, "position": 4}, {"page": 6, "position": 7}]
+    },
+    {
+      "id": "nautical-protocol",
+      "name": "Nautical Protocal",
+      "copies": 1,
+      "text": "All players immediately and simultaneously pass their highest OR lowest value Manifest card to the player on their right (face-down)",
+      "effects": [{"type": "pass-manifest-card", "choice": ["highest", "lowest"], "to": "right"}],
+      "printed": [{"page": 6, "position": 5}]
+    },
+    {
+      "id": "state-funding",
+      "name": "State Funding",
+      "copies": 1,
+      "text": "All Players gets +1 {orders} this round / All Players gain 3 {token} right now",
+      "effects": [{"type": "extra-orders", "orders": 1}, {"type": "gain-tokens", "tokens": 3}],
+      "printed": [{"page": 6, "position": 6}]
+    }
+  ],
+  "passengerBack": {
+    "reward": {
+      "chooseOne": [{"vp": 2}, {"tokens": 2}]
+    },
+    "destinations": {"canada": "victoria", "usa": "anacortes"}
+  },
+  "passengers": [
+    {"id": "kayak-gang", "name": "Kayak Gang", "flavour": "Where is my wet suit?", "origin": "canada", "destination": "orcas", "vp": 2, "tokens": 0, "upgrades": 0, "ordersOnUnload": 1, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": "After unloading this Passenger, +1 {orders} this turn", "page": 7, "position": 1},
+    {"id": "risky-kayaker", "name": "Risky Kayaker", "flavour": "Must get close to Orca", "origin": "canada", "destination": "lopez", "vp": 4, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 1, "orcaTokens": 0, "slots": 1, "text": "While this Passenger is on your ferry, +1 {vp} when entering a space with the Orca. (max 1 per turn)", "page": 7, "position": 2},
+    {"id": "salmon-speculator", "name": "Salmon Speculator", "flavour": "I’ll time the Market", "origin": "canada", "destination": "san-juan", "vp": 2, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 1, "slots": 1, "text": "While this Passenger is on your ferry, +1 {token} when entering a space with the Orca. (max 1 per turn)", "page": 7, "position": 3},
+    {"id": "totem-carver", "name": "Totem Carver", "flavour": "Ancestral Cedar Heritage", "origin": "canada", "destination": "shaw", "vp": 4, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": null, "page": 7, "position": 4},
+    {"id": "local-dog", "name": "Local Dog", "flavour": "Woof, probably", "origin": "canada", "destination": "orcas", "vp": 2, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 0, "text": "This Passenger takes up zero slots of your ferry’s capacity.", "page": 7, "position": 5},
+    {"id": "local-seagull", "name": "Local Seagull", "flavour": "SQUAAAAAAAA", "origin": "canada", "destination": "lopez", "vp": 4, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 0, "text": "This Passenger takes up zero slots of your ferry’s capacity.", "page": 7, "position": 6},
+    {"id": "local-salmon", "name": "Local Salmon", "flavour": "Splish Splash", "origin": "canada", "destination": "san-juan", "vp": 2, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 0, "text": "This Passenger takes up zero slots of your ferry’s capacity.", "page": 7, "position": 7},
+    {"id": "local-crab", "name": "Local Crab", "flavour": "Pinch Pinch", "origin": "canada", "destination": "shaw", "vp": 3, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 0, "text": "This Passenger takes up zero slots of your ferry’s capacity.", "page": 7, "position": 8},
+    {"id": "geoduck-magnate", "name": "Geoduck Magnate", "flavour": "Beware the Biotoxin", "origin": "canada", "destination": "orcas", "vp": 0, "tokens": 3, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 1, "slots": 1, "text": "While this Passenger is on your ferry, +1 {token} when entering a space with the Orca. (max 1 per turn)", "page": 8, "position": 1},
+    {"id": "farmer-chad", "name": "Farmer Chad", "flavour": "Too many parsnips", "origin": "canada", "destination": "lopez", "vp": 3, "tokens": 2, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": null, "page": 8, "position": 2},
+    {"id": "lavender-man", "name": "Lavender Man", "flavour": "This is my entire personality", "origin": "canada", "destination": "san-juan", "vp": 0, "tokens": 3, "upgrades": 0, "ordersOnUnload": 1, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": "After unloading this Passenger, +1 {orders} this turn", "page": 8, "position": 3},
+    {"id": "3-kids-in-a-trench-coat", "name": "3 Kids in a Trench Coat", "flavour": "Yes sir I am a ship driver!", "origin": "canada", "destination": "shaw", "vp": 0, "tokens": 0, "upgrades": 1, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": null, "page": 8, "position": 4},
+    {"id": "a-black-bear", "name": "A Black Bear", "flavour": "Last time, I swam instead", "origin": "canada", "destination": "orcas", "vp": 0, "tokens": 4, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 2, "text": "This Passenger takes up two slots of your ferry’s capacity.", "page": 8, "position": 5},
+    {"id": "ferry-worker", "name": "Ferry Worker", "flavour": "I’m on break", "origin": "canada", "destination": "lopez", "vp": 0, "tokens": 0, "upgrades": 1, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": null, "page": 8, "position": 6},
+    {"id": "treasure-hunters", "name": "Treasure Hunters", "flavour": "We are not pirates!", "origin": "canada", "destination": "san-juan", "vp": 2, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 1, "slots": 1, "text": "While this Passenger is on your ferry, +1 {token} when entering a space with the Orca. (max 1 per turn)", "page": 8, "position": 7},
+    {"id": "poutine-exporter", "name": "Poutine Exporter", "flavour": "All aboard the Gravy Boat", "origin": "canada", "destination": "shaw", "vp": 0, "tokens": 3, "upgrades": 0, "ordersOnUnload": 1, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": "After unloading this Passenger, +1 {orders} this turn", "page": 8, "position": 8},
+    {"id": "hiking-club", "name": "Hiking Club", "flavour": "Pulled up by their bootstraps", "origin": "canada", "destination": "orcas", "vp": 4, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 2, "text": "This Passenger takes up two slots of your ferry’s capacity.", "page": 9, "position": 1},
+    {"id": "routine-waver", "name": "Routine Waver", "flavour": "You Better Wave Back", "origin": "canada", "destination": "lopez", "vp": 2, "tokens": 3, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": null, "page": 9, "position": 2},
+    {"id": "militant-boardgamers", "name": "Militant Boardgamers", "flavour": "Play to win, with a view!", "origin": "canada", "destination": "san-juan", "vp": 0, "tokens": 4, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 2, "text": "This Passenger takes up two slots of your ferry’s capacity.", "page": 9, "position": 3},
+    {"id": "orca-enthusiast", "name": "Orca Enthusiast", "flavour": "Having a whale of a time", "origin": "canada", "destination": "shaw", "vp": 3, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 1, "orcaTokens": 0, "slots": 1, "text": "While this Passenger is on your ferry, +1 {vp} when entering a space with the Orca. (max 1 per turn)", "page": 9, "position": 4},
+    {"id": "single-bicycler", "name": "Single Bicycler", "flavour": "Alone by choice, probably", "origin": "canada", "destination": "orcas", "vp": 3, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": null, "page": 9, "position": 5},
+    {"id": "maritime-engineer", "name": "Maritime Engineer", "flavour": "Boat Magician", "origin": "canada", "destination": "lopez", "vp": 0, "tokens": 0, "upgrades": 1, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": null, "page": 9, "position": 6},
+    {"id": "sentient-moss", "name": "Sentient Moss", "flavour": "Must… Spread…", "origin": "canada", "destination": "san-juan", "vp": 3, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": null, "page": 9, "position": 7},
+    {"id": "secret-pirate", "name": "Secret Pirate", "flavour": "The parrot is a service animal", "origin": "canada", "destination": "shaw", "vp": 0, "tokens": 0, "upgrades": 1, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": null, "page": 9, "position": 8},
+    {"id": "naval-surplus-dealer", "name": "Naval Surplus Dealer", "flavour": "It’s legit, it fell off of a barge", "origin": "usa", "destination": "orcas", "vp": 0, "tokens": 0, "upgrades": 1, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": null, "page": 10, "position": 1},
+    {"id": "reefnetters", "name": "Reefnetters", "flavour": "A Lummi Tradition", "origin": "usa", "destination": "lopez", "vp": 3, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": null, "page": 10, "position": 2},
+    {"id": "box-of-boat-parts", "name": "Box of Boat Parts", "flavour": "How convenient...", "origin": "usa", "destination": "san-juan", "vp": 0, "tokens": 0, "upgrades": 1, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": null, "page": 10, "position": 3},
+    {"id": "poet", "name": "Poet", "flavour": "Life is Life", "origin": "usa", "destination": "shaw", "vp": 2, "tokens": 2, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": null, "page": 10, "position": 4},
+    {"id": "mountain-man", "name": "Mountain Man", "flavour": "Mt. Constitution ain’t tough", "origin": "usa", "destination": "orcas", "vp": 1, "tokens": 3, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": null, "page": 10, "position": 5},
+    {"id": "nature-commune", "name": "Nature Commune", "flavour": "You can’t own land, man", "origin": "usa", "destination": "lopez", "vp": 2, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 1, "slots": 1, "text": "While this Passenger is on your ferry, +1 {token} when entering a space with the Orca. (max 1 per turn)", "page": 10, "position": 6},
+    {"id": "coffee-snob", "name": "Coffee Snob", "flavour": "They only had French press", "origin": "usa", "destination": "san-juan", "vp": 3, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 1, "slots": 1, "text": "While this Passenger is on your ferry, +1 {token} when entering a space with the Orca. (max 1 per turn)", "page": 10, "position": 7},
+    {"id": "pack-of-nuns", "name": "Pack of Nuns", "flavour": "We used to run this place", "origin": "usa", "destination": "shaw", "vp": 4, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 2, "text": "This Passenger takes up two slots of your ferry’s capacity.", "page": 10, "position": 8},
+    {"id": "bicycle-gang", "name": "Bicycle Gang", "flavour": "Ride to live, live to ride", "origin": "usa", "destination": "orcas", "vp": 5, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 2, "text": "This Passenger takes up two slots of your ferry’s capacity.", "page": 11, "position": 1},
+    {"id": "farmer-sharon", "name": "Farmer Sharon", "flavour": "Not Enough Mushrooms", "origin": "usa", "destination": "lopez", "vp": 3, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": null, "page": 11, "position": 2},
+    {"id": "orca-zealot", "name": "Orca Zealot", "flavour": "In my prior life I was an Orca", "origin": "usa", "destination": "san-juan", "vp": 3, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 1, "orcaTokens": 0, "slots": 1, "text": "While this Passenger is on your ferry, +1 {vp} when entering a space with the Orca. (max 1 per turn)", "page": 11, "position": 3},
+    {"id": "pack-of-tourists", "name": "Pack of Tourists", "flavour": "Where’s the WIFI?", "origin": "usa", "destination": "shaw", "vp": 4, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 2, "text": "This Passenger takes up two slots of your ferry’s capacity.", "page": 11, "position": 4},
+    {"id": "loose-child", "name": "Loose Child", "flavour": "Get back here, NOW!", "origin": "usa", "destination": "orcas", "vp": 0, "tokens": 4, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 0, "text": "This Passenger takes up zero slots of your ferry’s capacity.", "page": 11, "position": 5},
+    {"id": "loose-baby", "name": "Loose Baby", "flavour": "Goo goo ga ga", "origin": "usa", "destination": "lopez", "vp": 2, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 0, "text": "This Passenger takes up zero slots of your ferry’s capacity.", "page": 11, "position": 6},
+    {"id": "crate-of-beer", "name": "Crate of Beer", "flavour": "Pinkies out", "origin": "usa", "destination": "san-juan", "vp": 0, "tokens": 3, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 0, "text": "This Passenger takes up zero slots of your ferry’s capacity.", "page": 11, "position": 7},
+    {"id": "the-hermit", "name": "The Hermit", "flavour": "…", "origin": "usa", "destination": "shaw", "vp": 3, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 0, "text": "This Passenger takes up zero slots of your ferry’s capacity.", "page": 11, "position": 8},
+    {"id": "an-actual-orca", "name": "An Actual Orca", "flavour": "Hitching a ride", "origin": "usa", "destination": "orcas", "vp": 4, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 1, "orcaTokens": 0, "slots": 1, "text": "While this Passenger is on your ferry, +1 {vp} when entering a space with the Orca. (max 1 per turn)", "page": 12, "position": 1},
+    {"id": "beer-snob", "name": "Beer Snob", "flavour": "They only had 12 IPAs", "origin": "usa", "destination": "lopez", "vp": 1, "tokens": 2, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": null, "page": 12, "position": 2},
+    {"id": "pig-war-reenactors", "name": "Pig War Reenactors", "flavour": "Never Forget", "origin": "usa", "destination": "san-juan", "vp": 4, "tokens": 0, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 2, "text": "This Passenger takes up two slots of your ferry’s capacity.", "page": 12, "position": 3},
+    {"id": "fbi-agents", "name": "FBI Agents", "flavour": "Coffee and Pie, please", "origin": "usa", "destination": "shaw", "vp": 2, "tokens": 1, "upgrades": 0, "ordersOnUnload": 1, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": "After unloading this Passenger, +1 {orders} this turn", "page": 12, "position": 4},
+    {"id": "former-ferry-captain", "name": "Former Ferry Captain", "flavour": "Back in my day…", "origin": "usa", "destination": "orcas", "vp": 0, "tokens": 0, "upgrades": 1, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": null, "page": 12, "position": 5},
+    {"id": "native-archivist", "name": "Native Archivist", "flavour": "Coastal Salish Preservation", "origin": "usa", "destination": "lopez", "vp": 2, "tokens": 0, "upgrades": 0, "ordersOnUnload": 1, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": "After unloading this Passenger, +1 {orders} this turn", "page": 12, "position": 6},
+    {"id": "ferry-captain", "name": "Ferry Captain", "flavour": "Wait, who’s at the helm?", "origin": "usa", "destination": "san-juan", "vp": 0, "tokens": 0, "upgrades": 1, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": null, "page": 12, "position": 7},
+    {"id": "historian", "name": "Historian", "flavour": "The Little Red Schoolhouse!", "origin": "usa", "destination": "shaw", "vp": 2, "tokens": 2, "upgrades": 0, "ordersOnUnload": 0, "orcaVp": 0, "orcaTokens": 0, "slots": 1, "text": null, "page": 12, "position": 8}
+  ]
+}

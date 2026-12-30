@@ -1,0 +1,69 @@
+{
+  "source": "docs/source/Game Components.pdf, page 2; terminal bonuses also agree with docs/source/Rules.pdf page 4 and Player Aids.pdf. Checked against a second, independent reading, 2026-12-30. The board leaves four circles unnamed; their ids here are ours. x and y are rough circle centres as fractions of the page's width and height, for drawing only; Victoria and Anacortes run off the page's edges. Connections run both ways.",
+  "spaces": [
+    {"id": "victoria", "name": "Victoria", "kind": "mainland", "origin": "canada", "orcaMayEnter": false, "x": 0.0, "y": 0.213},
+    {"id": "anacortes", "name": "Anacortes", "kind": "mainland", "origin": "usa", "orcaMayEnter": false, "x": 1.0, "y": 0.551},
+    {"id": "san-juan", "name": "San Juan", "kind": "island", "origin": null, "orcaMayEnter": true, "x": 0.413, "y": 0.357},
+    {"id": "orcas", "name": "Orcas", "kind": "island", "origin": null, "orcaMayEnter": true, "x": 0.501, "y": 0.155},
+    {"id": "shaw", "name": "Shaw", "kind": "island", "origin": null, "orcaMayEnter": true, "x": 0.583, "y": 0.278},
+    {"id": "lopez", "name": "Lopez", "kind": "island", "origin": null, "orcaMayEnter": true, "x": 0.691, "y": 0.331},
+    {"id": "water-northwest", "name": null, "kind": "water", "origin": null, "orcaMayEnter": true, "x": 0.325, "y": 0.16},
+    {"id": "water-centre", "name": null, "kind": "water", "origin": null, "orcaMayEnter": true, "x": 0.535, "y": 0.44},
+    {"id": "water-south", "name": null, "kind": "water", "origin": null, "orcaMayEnter": true, "x": 0.516, "y": 0.649},
+    {"id": "water-east", "name": null, "kind": "water", "origin": null, "orcaMayEnter": true, "x": 0.793, "y": 0.419}
+  ],
+  "connections": [
+    ["victoria", "water-northwest"],
+    ["victoria", "water-south"],
+    ["water-northwest", "orcas"],
+    ["water-northwest", "san-juan"],
+    ["orcas", "shaw"],
+    ["shaw", "lopez"],
+    ["shaw", "water-centre"],
+    ["san-juan", "water-centre"],
+    ["water-centre", "water-south"],
+    ["water-south", "anacortes"],
+    ["lopez", "water-east"],
+    ["water-east", "anacortes"]
+  ],
+  "orcaStart": "san-juan",
+  "mainlandTerminal": {"size": 7},
+  "islandTerminals": [
+    {
+      "island": "san-juan",
+      "startFaceDown": 2,
+      "loadBonus": {
+        "origins": ["usa"],
+        "vp": 0,
+        "tokens": 1
+      }
+    },
+    {
+      "island": "orcas",
+      "startFaceDown": 2,
+      "loadBonus": {
+        "origins": ["usa"],
+        "vp": 1,
+        "tokens": 0
+      }
+    },
+    {
+      "island": "shaw",
+      "startFaceDown": 2,
+      "loadBonus": {
+        "origins": ["canada", "usa"],
+        "vp": 0,
+        "tokens": 1
+      }
+    },
+    {
+      "island": "lopez",
+      "startFaceDown": 2,
+      "loadBonus": {
+        "origins": ["canada"],
+        "vp": 1,
+        "tokens": 0
+      }
+    }
+  ]
+}

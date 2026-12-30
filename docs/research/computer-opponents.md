@@ -153,3 +153,17 @@ Rules assumed, all for [the rules ticket](https://github.com/LordOfTheMeeples/Fe
 Simplified: ferries start at Victoria or Anacortes at random; Refresh happens first or not at all; the Token for four more Passengers is never used; Repairs upgrades the first track open; Nautical Protocol passes at random.
 
 Not verified: speed on the server's cores, speed through the platform's `game.apply`, and strength against people. I read only the abstracts of Justesen and Karnin.
+
+## Check on fresh seeds
+
+Three match-ups replayed afterwards on seeds not used above (4 Seats, even is 25 %):
+
+| One Seat | Against | Matches | Wins | Reported above |
+|---|---|---|---|---|
+| Width 100 | Width 8 | 756 | 55 % | 57 % ± 3 |
+| Width 300 | Width 100 | 184 | 34 % | 34 % ± 5 |
+| Sampled card, 8 samples | Greedy card | 388 | 24 % ± 4 | 30 % ± 3 |
+
+The planner's gains hold. **The sampled card search's gain did not repeat**: treat it as unproven. The two batches together give about 28 %.
+
+The test code is kept beside this file, in [computer-opponents-scripts](computer-opponents-scripts/): `ff.mjs` is the rules core, `e3.mjs` plays the match-ups.

@@ -136,14 +136,14 @@ The sampled search took a median of 63 ms at 8 samples and 238 ms at 30, on a lo
 ## Questions this raises
 
 1. **May the engine plan on its own compact turn model?** The platform expects a search to play through `game.apply`. If that is too slow, the engine needs a second, faster copy of the turn rules, held to the real ones by a test. Better to make the State compact first and measure.
-2. **One Move a step, or a whole turn?** Either works for the engine. Step Moves cost more time in total and may need a budget that shrinks through the turn.
+2. **One Move a step, or a whole turn?** ([#8](https://github.com/LordOfTheMeeples/FerryFrenzy/issues/8)) Either works for the engine. Step Moves cost more time in total and may need a budget that shrinks through the turn.
 3. **Is a 5-round Match what the designer sees?** If people take 8 or more, either the test core is wrong or strong play is much faster than expected. It affects how much Upgrades are worth.
 
 ## Method
 
 One JavaScript rules core (about 200 lines) on Node 24, up to 10 processes on 12 threads. It covers the four ferries, all 48 Passengers, the 12 Manifest cards and the 12 Events, transcribed by eye from the component sheets. It was not checked against the designer's play and is not kept in the repo.
 
-Rules assumed, all for [the rules ticket](https://github.com/LordOfTheMeeples/FerryFrenzy/issues/1) to settle:
+Rules assumed, all for [the rules ticket](https://github.com/LordOfTheMeeples/FerryFrenzy/issues/2) to settle:
 - A face-down Passenger takes 1 space whatever its face says.
 - A Passenger's Upgrade icon still costs Tokens.
 - Leaving the Orca costs a Token only if the ferry sailed into it this turn.
